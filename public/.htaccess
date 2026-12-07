@@ -1,0 +1,18 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /parfum-store/public/
+
+    # Jika file atau direktori ada, serve langsung
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+
+    # Arahkan semua request ke index.php
+    RewriteRule ^(.*)$ index.php?url=$1 [QSA,L]
+</IfModule>
+
+# Fallback jika mod_rewrite tidak aktif
+<IfModule !mod_rewrite.c>
+    # Akses manual via index.php?url=path/to/page
+    # Contoh: index.php?url=katalog/detail/5
+    ErrorDocument 404 /parfum-store/public/index.php
+</IfModule>

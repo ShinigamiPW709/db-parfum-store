@@ -1,0 +1,13 @@
+{
+    "name": "parfum-store/app",
+    "description": "Sistem e-commerce reseller parfum",
+    "type": "project",
+    "require": {
+        "midtrans/midtrans-php": "^2.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+}

@@ -1,0 +1,6 @@
+/vendor/
+.env
+Password WEB Admin dan Akses Web.txt
+*.log
+.DS_Store
+Thumbs.db
